@@ -10,34 +10,32 @@
       href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=IM+Fell+Double+Pica+SC&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/assets/css/style-missions.css" />
+    <link rel="stylesheet" href="assets/css/style-missions.css" />
   </head>
   <body>
     <!-- partie header -->
-    <header class="header">
-      <div class="header-left">
+    <header>
+      <div class="first-header">
         <a href="index.html" class="logo">
-          <img src="img/logo.svg" alt="ChronoEscape" />
+          <img src="assets/icons/logo.svg" alt="ChronoEscape" />
         </a>
-        <div class="nav">
-          <a href="index.html" class="nav-link">Accueil</a>
-          <a href="#missions" class="nav-link">Jouer</a>
-          <a href="#contact" class="nav-link">Nous contacter</a>
-        </div>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="#missions">Jouer</a></li>
+          <li><a href="#contact">Nous contacter</a></li>
+        </ul>
       </div>
-      <div class="header-right">
-        <a href="reservation.html" class="btn">Réserver</a>
-      </div>
+      <a href="reservation.html" class="btn">Réserver</a>
     </header>
 
     <!-- partie principale -->
     <main>
       <!-- partie banniere -->
-      <div class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-          <h1 class="hero-title">Nos scénarios d'évasions</h1>
-          <p class="hero-subtitle">
+      <div class="banner">
+        <div class="banner-bg"></div>
+        <div class="banner-text">
+          <h1>Nos scénarios d'évasions</h1>
+          <p>
             Une pièce, des énigmes, un compte à rebours.<br />Quelle mission
             relèverez-vous aujourd'hui ?
           </p>
@@ -46,76 +44,60 @@
       </div>
 
       <!-- partie missions -->
-      <div id="missions" class="missions">
-        <h2 class="section-title">Choisissez votre mission</h2>
+      <div id="missions" class="missions-box">
+        <h2>Choisissez votre mission</h2>
 
         <!-- ligne 1 -->
-        <div class="row-large">
-          <a href="mission-atelier.html" class="card card-large">
-            <img src="img/card-atelier.jpg" alt="L'Atelier" class="card-img" />
-            <div class="card-overlay">
-              <div class="card-info">
-                <span class="tag fantastic">Fantastique</span>
-                <h3 class="card-title">L'Atelier</h3>
-                <div class="card-details">
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-users.svg"
-                      alt="Joueurs"
-                      class="icon-small"
-                    />
+        <div class="card-container">
+          <a href="mission-atelier.html" class="card big-card">
+            <img src="assets/icons/card-atelier.jpg" alt="L'Atelier" />
+            <div class="card-filter">
+              <div class="card-text">
+                <span class="category fantastic">Fantastique</span>
+                <h3>L'Atelier</h3>
+                <div class="card-meta">
+                  <span
+                    ><img src="assets/icons/icon-users.svg" alt="Joueurs" />
                     2-5</span
                   >
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-clock.svg"
-                      alt="Durée"
-                      class="icon-small"
-                    />
+                  <span
+                    ><img src="assets/icons/icon-clock.svg" alt="Durée" />
                     60min</span
                   >
                 </div>
                 <div class="stars">
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
                 </div>
               </div>
             </div>
           </a>
 
-          <a href="mission-asile.html" class="card card-large">
-            <img src="img/card-asile.jpg" alt="L'Asile" class="card-img" />
-            <div class="card-overlay">
-              <div class="card-info">
-                <span class="tag horror">Horreur</span>
-                <h3 class="card-title">L'Asile</h3>
-                <div class="card-details">
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-users.svg"
-                      alt="Joueurs"
-                      class="icon-small"
-                    />
+          <a href="mission-asile.html" class="card big-card">
+            <img src="assets/icons/card-asile.jpg" alt="L'Asile" />
+            <div class="card-filter">
+              <div class="card-text">
+                <span class="category horror">Horreur</span>
+                <h3>L'Asile</h3>
+                <div class="card-meta">
+                  <span
+                    ><img src="assets/icons/icon-users.svg" alt="Joueurs" />
                     3-6</span
                   >
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-clock.svg"
-                      alt="Durée"
-                      class="icon-small"
-                    />
+                  <span
+                    ><img src="assets/icons/icon-clock.svg" alt="Durée" />
                     60min</span
                   >
                 </div>
                 <div class="stars">
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
                 </div>
               </div>
             </div>
@@ -123,72 +105,56 @@
         </div>
 
         <!-- ligne 2 -->
-        <div class="row-medium">
-          <a href="mission-labo.html" class="card card-medium">
-            <img src="img/card-labo.jpg" alt="Le Labo" class="card-img" />
-            <div class="card-overlay">
-              <div class="card-info">
-                <span class="tag horror">Horreur</span>
-                <h3 class="card-title">Le Labo</h3>
-                <div class="card-details">
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-users.svg"
-                      alt="Joueurs"
-                      class="icon-small"
-                    />
+        <div class="card-container">
+          <a href="mission-labo.html" class="card small-card">
+            <img src="assets/icons/card-labo.jpg" alt="Le Labo" />
+            <div class="card-filter">
+              <div class="card-text">
+                <span class="category horror">Horreur</span>
+                <h3>Le Labo</h3>
+                <div class="card-meta">
+                  <span
+                    ><img src="assets/icons/icon-users.svg" alt="Joueurs" />
                     2-4</span
                   >
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-clock.svg"
-                      alt="Durée"
-                      class="icon-small"
-                    />
+                  <span
+                    ><img src="assets/icons/icon-clock.svg" alt="Durée" />
                     45min</span
                   >
                 </div>
                 <div class="stars">
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
                 </div>
               </div>
             </div>
           </a>
 
-          <a href="mission-tresor.html" class="card card-medium">
-            <img src="img/card-tresor.jpg" alt="Le Trésor" class="card-img" />
-            <div class="card-overlay">
-              <div class="card-info">
-                <span class="tag adventure">Aventure</span>
-                <h3 class="card-title">Le Trésor</h3>
-                <div class="card-details">
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-users.svg"
-                      alt="Joueurs"
-                      class="icon-small"
-                    />
+          <a href="mission-tresor.html" class="card small-card">
+            <img src="assets/icons/card-tresor.jpg" alt="Le Trésor" />
+            <div class="card-filter">
+              <div class="card-text">
+                <span class="category adventure">Aventure</span>
+                <h3>Le Trésor</h3>
+                <div class="card-meta">
+                  <span
+                    ><img src="assets/icons/icon-users.svg" alt="Joueurs" />
                     2-6</span
                   >
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-clock.svg"
-                      alt="Durée"
-                      class="icon-small"
-                    />
+                  <span
+                    ><img src="assets/icons/icon-clock.svg" alt="Durée" />
                     60min</span
                   >
                 </div>
                 <div class="stars">
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
                 </div>
               </div>
             </div>
@@ -196,57 +162,49 @@
         </div>
 
         <!-- ligne 3 -->
-        <div class="row-center">
-          <a href="mission-bureau.html" class="card card-medium">
-            <img src="img/card-bureau.jpg" alt="Le Bureau" class="card-img" />
-            <div class="card-overlay">
-              <div class="card-info">
-                <span class="tag adventure">Aventure</span>
-                <h3 class="card-title">Le Bureau</h3>
-                <div class="card-details">
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-users.svg"
-                      alt="Joueurs"
-                      class="icon-small"
-                    />
+        <div class="card-container">
+          <a href="mission-bureau.html" class="card small-card">
+            <img src="assets/icons/card-dossier.jpg" alt="Le Bureau" />
+            <div class="card-filter">
+              <div class="card-text">
+                <span class="category adventure">Aventure</span>
+                <h3>Le Bureau</h3>
+                <div class="card-meta">
+                  <span
+                    ><img src="assets/icons/icon-users.svg" alt="Joueurs" />
                     2-4</span
                   >
-                  <span class="detail-item"
-                    ><img
-                      src="img/icon-clock.svg"
-                      alt="Durée"
-                      class="icon-small"
-                    />
+                  <span
+                    ><img src="assets/icons/icon-clock.svg" alt="Durée" />
                     60min</span
                   >
                 </div>
                 <div class="stars">
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
-                  <img src="img/star.svg" alt="Étoile" class="star-icon" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
+                  <img src="assets/icons/star.svg" alt="Étoile" />
                 </div>
               </div>
             </div>
           </a>
         </div>
 
-        <div class="divider"></div>
+        <div class="line"></div>
       </div>
 
       <!-- partie presentation -->
-      <div class="about">
-        <div class="about-bg"></div>
-        <div class="about-content">
-          <h2 class="about-title">Les escape games en ligne</h2>
-          <p class="about-text">
+      <div class="presentation">
+        <div class="presentation-bg"></div>
+        <div class="presentation-text">
+          <h2>Les escape games en ligne</h2>
+          <p>
             Découvrez Chronos Escape et amusez-vous en famille ou entre amis
             grâce à nos jeux d'évasion en ligne. Accessibles sans réservation,
             tous nos jeux sont jouables directement depuis votre navigateur.
           </p>
-          <p class="about-text">
+          <p>
             Devenez détective, agent secret ou voyageur temporel pour enquêter
             dans des lieux mystérieux. Fouillez les décors, résolvez les énigmes
             et déverrouillez tous les secrets avant la fin du chrono. Choisissez
@@ -257,34 +215,30 @@
     </main>
 
     <!-- partie footer -->
-    <footer id="contact" class="footer">
-      <div class="footer-col">
-        <p class="footer-title">Retrouvez nous sur nos réseaux</p>
-        <a href="#" class="footer-link">
-          <img src="img/youtube.svg" alt="YouTube" class="social-icon" />
+    <footer id="contact">
+      <div class="footer-column">
+        <p class="footer-head">Retrouvez nous sur nos réseaux</p>
+        <a href="#">
+          <img src="assets/icons/youtube.svg" alt="YouTube" />
           @chronoescape.amiens
         </a>
-        <a href="#" class="footer-link">
-          <img src="img/instagram.svg" alt="Instagram" class="social-icon" />
+        <a href="#">
+          <img src="assets/icons/instagram.svg" alt="Instagram" />
           @chrono-escape.amiens
         </a>
       </div>
 
-      <div class="footer-col">
-        <p class="footer-title">Nos coordonnées</p>
-        <p class="footer-text">
-          14 Rue des Horlogers, 80000<br />Amiens, France
-        </p>
-        <a href="mailto:contact@chronos-escape.fr" class="footer-link"
-          >contact@chronos-escape.fr</a
-        >
-        <p class="footer-text">03 22 48 91 04</p>
+      <div class="footer-column">
+        <p class="footer-head">Nos coordonnées</p>
+        <p>14 Rue des Horlogers, 80000<br />Amiens, France</p>
+        <a href="">contact@chronos-escape.fr</a>
+        <p>03 22 48 91 04</p>
       </div>
 
-      <div class="footer-col">
-        <p class="footer-title">Mentions légales</p>
-        <a href="#" class="footer-link">Politiques de confidentialités</a>
-        <a href="#" class="footer-link">Sources</a>
+      <div class="footer-column">
+        <p class="footer-head">Mentions légales</p>
+        <a href="">Politiques de confidentialités</a>
+        <a href="">Sources</a>
       </div>
     </footer>
   </body>
