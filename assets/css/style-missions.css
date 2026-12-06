@@ -1,0 +1,302 @@
+:root {
+  --bg-main: #101018;
+  --bg-white: #ffffffcc;
+  --purple: #3b0e7e;
+  --black: #000000;
+
+  --fantastic: #b44fff;
+  --horror: #ff2538;
+  --adventure: #ffa000;
+
+  --font-title: "IM Fell Double Pica SC", serif;
+  --font-text: "Arimo", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-text);
+  color: var(--bg-white);
+  font-size: 16px;
+}
+
+h1,
+h2 {
+  font-family: var(--font-title);
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+/* bouton */
+.btn {
+  background-color: var(--purple);
+  color: var(--bg-white);
+  text-decoration: none;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+/* partie header */
+header {
+  background-color: var(--bg-white);
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.first-header {
+  width: 75%;
+  display: flex;
+  align-items: center;
+  gap: 6%;
+}
+
+.logo {
+  width: 16%;
+}
+
+.logo img {
+  width: 100%;
+}
+
+header ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+header ul a {
+  color: var(--black);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* fonds floutes communs */
+.banner-bg,
+.presentation-bg {
+  position: absolute;
+  inset: -15px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
+}
+
+/* partie banniere */
+.banner {
+  position: relative;
+  height: 540px;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  overflow: hidden;
+}
+
+.banner-bg {
+  background-image:
+    linear-gradient(to right, var(--black) 20%, transparent 100%),
+    url("../icons/bg-hero.png");
+}
+
+.banner-text {
+  position: relative;
+  z-index: 2;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.banner h1 {
+  font-size: 48px;
+}
+
+.banner p {
+  font-size: 18px;
+}
+
+/* partie des missions */
+.missions-box {
+  width: 80%;
+  margin: 0 auto;
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.missions-box h2 {
+  font-size: 36px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+}
+
+/* cartes */
+.card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--bg-white);
+}
+
+.big-card {
+  width: 48.5%;
+  aspect-ratio: 16 / 10;
+}
+
+.small-card {
+  width: 38%;
+  aspect-ratio: 16 / 10;
+}
+
+.card > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-filter {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 40%, var(--black) 100%);
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.category {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.fantastic {
+  color: var(--fantastic);
+}
+.horror {
+  color: var(--horror);
+}
+.adventure {
+  color: var(--adventure);
+}
+
+.card h3 {
+  font-size: 22px;
+}
+
+.card-meta {
+  font-size: 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.card-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.card-meta img,
+.stars img,
+footer img {
+  width: 24px;
+}
+
+.line {
+  height: 1px;
+  background-color: var(--bg-white);
+  margin-top: 40px;
+}
+
+/* partie de la presentation */
+.presentation {
+  position: relative;
+  height: 460px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.presentation-bg {
+  background-image: url("../icons/bg-about.jpg");
+  opacity: 0.4;
+}
+
+.presentation-text {
+  position: relative;
+  z-index: 2;
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.presentation h2 {
+  font-size: 38px;
+}
+
+.presentation p {
+  font-size: 18px;
+}
+
+/* partie du footer */
+footer {
+  background-color: var(--bg-white);
+  color: var(--black);
+  margin-top: 80px;
+  padding: 50px 20%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+footer a,
+footer p {
+  font-size: 14px;
+  color: var(--black);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-head {
+  font-size: 16px;
+}
