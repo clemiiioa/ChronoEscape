@@ -10,20 +10,14 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	color: var(--text-primary);
-	padding: 5% 8%;
-	background-color: var(--bg-primary);
 	position: relative;
 	z-index: 1001;
-	border-bottom: 1px solid var(--border-default);
 }
 
 header button {
 	background-color: transparent;
 	border: none;
 	width: 10%;
-	/* Permets d'avoir un curseur different en passant sur le bouton fonctionne que sur pc */
-	cursor: pointer;
 }
 
 header button img {
