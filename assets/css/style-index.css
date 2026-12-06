@@ -1,0 +1,90 @@
+:root {
+  --bg-main: #101018;
+  --bg-white: #ffffffcc;
+  --purple: #3b0e7e;
+  --black: #000000;
+
+  --fantastic: #b44fff;
+  --horror: #ff2538;
+  --adventure: #ffa000;
+
+  --font-title: "IM Fell Double Pica SC", serif;
+  --font-text: "Arimo", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* partie header exactement la meme chose pour toutes les pages */
+header {
+  background-color: var(--bg-white);
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.first-header {
+  width: 75%;
+  display: flex;
+  align-items: center;
+  gap: 6%;
+}
+
+.logo {
+  width: 16%;
+}
+
+.logo img {
+  width: 100%;
+}
+
+header ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+header ul a {
+  color: var(--black);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* partie du footer exactement la meme chose pour toutes les pages */
+footer {
+  background-color: var(--bg-white);
+  color: var(--black);
+  margin-top: 80px;
+  padding: 50px 20%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+footer a,
+footer p {
+  font-size: 14px;
+  color: var(--black);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-head {
+  font-size: 16px;
+}
