@@ -46,7 +46,7 @@ h2 {
   border-radius: 8px;
 }
 
-/* fonds floutes communs */
+/* fonds flou communs */
 .banner-bg,
 .presentation-bg {
   position: absolute;
@@ -56,7 +56,7 @@ h2 {
   filter: blur(4px);
 }
 
-/* partie banniere */
+/* partie banniere de fond */
 .banner {
   position: relative;
   height: 540px;
@@ -201,7 +201,7 @@ footer img {
   margin-top: 40px;
 }
 
-/* partie de la presentation */
+/* partie de la presentation du site */
 .presentation {
   position: relative;
   height: 460px;
@@ -232,4 +232,94 @@ footer img {
 
 .presentation p {
   font-size: 18px;
+}
+
+/* responsive tablette */
+@media (max-width: 1024px) {
+  .banner {
+    height: 440px;
+    padding: 0 6%;
+  }
+
+  .banner-text {
+    width: 65%;
+  }
+
+  .banner h1 {
+    font-size: 40px;
+  }
+
+  .missions-box {
+    width: 90%;
+  }
+
+  .small-card {
+    width: 48.5%;
+  }
+
+  .presentation-text {
+    width: 75%;
+  }
+}
+
+/* responsive mobile */
+@media (max-width: 600px) {
+  .banner {
+    height: auto;
+    padding: 60px 6%;
+  }
+
+  .banner-text {
+    width: 100%;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .banner p {
+    font-size: 16px;
+  }
+
+  .missions-box {
+    width: 90%;
+    padding: 40px 0;
+    gap: 20px;
+  }
+
+  .missions-box h2 {
+    font-size: 28px;
+  }
+
+  .card-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .big-card,
+  .small-card {
+    width: 100%;
+  }
+
+  .card-meta img,
+  .stars img {
+    width: 18px;
+  }
+
+  .presentation {
+    height: auto;
+    padding: 60px 6%;
+  }
+
+  .presentation-text {
+    width: 100%;
+  }
+
+  .presentation h2 {
+    font-size: 28px;
+  }
+
+  .presentation p {
+    font-size: 16px;
+  }
 }
