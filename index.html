@@ -1,24 +1,274 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>ChronoEscape - Accueil</title>
-	<link rel="stylesheet" href="./assets/css/style.css">
-	<script src="./assets/js/script.js" defer></script>
+	<meta name="description" content="Découvrez les escape games en ligne de ChronoEscape. Résolvez des énigmes seul ou en équipe.">
+	<title>ChronoEscape — Le temps est compté</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=IM+Fell+Double+Pica+SC&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./assets/css/style-missions.css">
+	<link rel="stylesheet" href="./assets/css/style-index.css">
+	<script defer src="./assets/js/script.js"></script>
 </head>
-
 <body>
 	<header>
-
+		<div class="first-header">
+			<a href="index.html" class="logo">
+				<img src="assets/icons/logo.svg" alt="ChronoEscape">
+			</a>
+			<ul>
+				<li><a href="index.html">Accueil</a></li>
+				<li><a href="#missions">Jouer</a></li>
+				<li><a href="#contact">Nous contacter</a></li>
+			</ul>
+		</div>
+		<a href="#missions" class="btn">Réserver</a>
 	</header>
+
 	<main>
+		<section class="hero" aria-labelledby="hero-title">
+			<div class="hero-background" aria-hidden="true">
+				<img src="./assets/img/figma/hero.png" alt="">
+			</div>
+			<div class="hero-overlay" aria-hidden="true"></div>
+			<div class="hero-content">
+				<p class="hero-eyebrow">CHRONOESCAPE <span aria-hidden="true">•</span> ESCAPE GAMES EN LIGNE</p>
+				<h1 id="hero-title">Le temps est compté.</h1>
+				<p class="hero-description">Des énigmes immersives à résoudre en solo ou avec votre équipe. Votre prochaine mission commence ici.</p>
+				<form class="hero-search" id="game-search" role="search">
+					<input id="game-query" name="q" type="search" aria-label="Rechercher un jeu ou un univers" placeholder="Rechercher un jeu ou un univers…">
+					<button class="btn" type="submit">Explorer</button>
+				</form>
+				<p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+			</div>
+		</section>
 
+		<section class="page-section featured-section" id="missions" aria-labelledby="featured-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="featured-title">À la une</h2>
+					<p class="section-description">Des histoires singulières, des énigmes à votre mesure.</p>
+				</div>
+				<a class="section-link" href="mission.html">Tous les jeux</a>
+			</div>
+			<div class="mission-grid">
+				<a class="mission-card" href="mission1.html" data-search="atelier fantastique">
+					<img src="./assets/icons/card-atelier.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-fantastic">Fantastique</span>
+						<span class="card-title">L'Atelier</span>
+						<span class="card-meta">1-3 joueurs <span aria-hidden="true">·</span> 90 min</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission2.html" data-search="asile horreur">
+					<img src="./assets/icons/card-asile.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-horror">Horreur</span>
+						<span class="card-title">L'Asile</span>
+						<span class="card-meta">1-4 joueurs <span aria-hidden="true">·</span> 40 min</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission4.html" data-search="tresor aventure">
+					<img src="./assets/icons/card-tresor.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-adventure">Aventure</span>
+						<span class="card-title">Le Trésor</span>
+						<span class="card-meta">1-4 joueurs <span aria-hidden="true">·</span> 40 min</span>
+					</span>
+				</a>
+			</div>
+		</section>
+
+		<section class="page-section universe-section" aria-labelledby="universe-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="universe-title">Trouvez votre univers</h2>
+					<p class="section-description">Une ambiance, un décor, une mission : choisissez votre porte d'entrée.</p>
+				</div>
+			</div>
+			<div class="universe-grid">
+				<a class="universe-card universe-adventure" href="mission.html">
+					<span class="universe-title">Aventure</span>
+					<span class="universe-number">01</span>
+					<span class="universe-tagline">Cap sur l'inconnu</span>
+				</a>
+				<a class="universe-card universe-fantastic" href="mission.html">
+					<span class="universe-title">Fantastique</span>
+					<span class="universe-number">02</span>
+					<span class="universe-tagline">Le réel s'efface</span>
+				</a>
+				<a class="universe-card universe-horror" href="mission.html">
+					<span class="universe-title">Horreur</span>
+					<span class="universe-number">03</span>
+					<span class="universe-tagline">Osez regarder</span>
+				</a>
+			</div>
+		</section>
+
+		<section class="page-section modes-section" aria-labelledby="modes-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="modes-title">Jouez comme vous aimez</h2>
+					<p class="section-description">Une aventure à votre rythme, sans réservation.</p>
+				</div>
+			</div>
+			<div class="mode-grid">
+				<a class="mode-card mode-solo" href="#missions">
+					<img src="./assets/icons/card-labo.jpg" alt="">
+					<span class="mode-overlay" aria-hidden="true"></span>
+					<span class="mode-copy">
+						<span class="mode-eyebrow">Votre formule</span>
+						<span class="mode-title">En solo</span>
+						<span class="mode-description">Prenez le temps d'observer, de fouiller et de résoudre chaque indice.</span>
+					</span>
+				</a>
+				<a class="mode-card mode-team" href="#missions">
+					<img src="./assets/icons/card-dossier.jpg" alt="">
+					<span class="mode-overlay" aria-hidden="true"></span>
+					<span class="mode-copy">
+						<span class="mode-eyebrow">Votre formule</span>
+						<span class="mode-title">En équipe</span>
+						<span class="mode-description">Partagez les indices et unissez vos idées pour percer le mystère.</span>
+					</span>
+				</a>
+			</div>
+		</section>
+
+		<section class="page-section popular-section" aria-labelledby="popular-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="popular-title">Les plus joués</h2>
+					<p class="section-description">Les missions que les joueurs recommandent encore et encore.</p>
+				</div>
+				<a class="section-link" href="mission.html">Découvrir</a>
+			</div>
+			<div class="mission-grid">
+				<a class="mission-card" href="mission3.html" data-search="labo enquête">
+					<img src="./assets/icons/card-labo.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-investigation">Enquête</span>
+						<span class="card-title">Le Labo</span>
+						<span class="card-meta">1-4 joueurs <span aria-hidden="true">·</span> 40 min</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission5.html" data-search="dossier secret aventure">
+					<img src="./assets/icons/card-dossier.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-adventure">Aventure</span>
+						<span class="card-title">Dossier secret</span>
+						<span class="card-meta">2-4 joueurs <span aria-hidden="true">·</span> 120 min</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission2.html" data-search="asile horreur">
+					<img src="./assets/icons/card-asile.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-horror">Horreur</span>
+						<span class="card-title">L'Asile</span>
+						<span class="card-meta">1-4 joueurs <span aria-hidden="true">·</span> 40 min</span>
+					</span>
+				</a>
+			</div>
+		</section>
+
+		<section class="page-section difficulty-section" aria-labelledby="difficulty-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="difficulty-title">À chaque équipe son défi</h2>
+					<p class="section-description">Choisissez le niveau qui vous ressemble.</p>
+				</div>
+			</div>
+			<div class="difficulty-grid">
+				<div class="difficulty-card">
+					<span class="difficulty-level">Niveau 01</span>
+					<h3>Facile</h3>
+					<p>Idéal pour débuter</p>
+				</div>
+				<div class="difficulty-card">
+					<span class="difficulty-level">Niveau 02</span>
+					<h3>Intermédiaire</h3>
+					<p>Pour les esprits affûtés</p>
+				</div>
+				<div class="difficulty-card">
+					<span class="difficulty-level">Niveau 03</span>
+					<h3>Difficile</h3>
+					<p>Le défi des experts</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="page-section latest-section" aria-labelledby="latest-title">
+			<div class="section-heading">
+				<div>
+					<h2 id="latest-title">Les dernières missions</h2>
+					<p class="section-description">De nouveaux mystères viennent enrichir votre prochaine soirée.</p>
+				</div>
+				<a class="section-link" href="mission.html">Voir les nouveautés</a>
+			</div>
+			<div class="mission-grid">
+				<a class="mission-card" href="mission5.html" data-search="dossier secret enquête">
+					<img src="./assets/icons/card-dossier.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-new">Nouveau</span>
+						<span class="card-title">Dossier secret</span>
+						<span class="card-meta">Enquête <span aria-hidden="true">·</span> 2-4 joueurs</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission1.html" data-search="atelier fantastique">
+					<img src="./assets/icons/card-atelier.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-new">Nouveau</span>
+						<span class="card-title">L'Atelier</span>
+						<span class="card-meta">Fantastique <span aria-hidden="true">·</span> 13 joueurs</span>
+					</span>
+				</a>
+				<a class="mission-card" href="mission4.html" data-search="tresor aventure">
+					<img src="./assets/icons/card-tresor.jpg" alt="">
+					<span class="card-copy">
+						<span class="category category-new">Nouveau</span>
+						<span class="card-title">Le Trésor</span>
+						<span class="card-meta">Aventure <span aria-hidden="true">·</span> 1-4 joueurs</span>
+					</span>
+				</a>
+			</div>
+		</section>
+
+		<section class="discovery" aria-labelledby="discovery-title">
+			<div class="discovery-background" aria-hidden="true">
+				<img src="./assets/img/figma/bandeau-decouverte.png" alt="">
+			</div>
+			<div class="discovery-overlay" aria-hidden="true"></div>
+			<div class="discovery-content">
+				<h2 id="discovery-title">Les escape games, chez vous.</h2>
+				<p>Découvrez ChronoEscape et vivez des aventures en famille ou entre amis. Accessibles sans réservation, nos jeux se lancent directement dans votre navigateur : observez les lieux, résolvez les énigmes et levez le voile sur le mystère.</p>
+			</div>
+		</section>
 	</main>
-	<footer>
 
+	<footer id="contact">
+		<div class="footer-column">
+			<p class="footer-head">Retrouvez nous sur nos réseaux</p>
+			<a href="#" class="social-link">
+				<img src="assets/icons/youtube.svg" alt="YouTube">
+				<span>@chronoescape.amiens</span>
+			</a>
+			<a href="#" class="social-link">
+				<img src="assets/icons/instagram.svg" alt="Instagram">
+				<span>@chrono-escape.amiens</span>
+			</a>
+		</div>
+		<div class="footer-column">
+			<p class="footer-head">Nos coordonnées</p>
+			<p>14 Rue des Horlogers, 80000<br>Amiens, France</p>
+			<a href="mailto:contact@chronos-escape.fr">contact@chronos-escape.fr</a>
+			<a href="tel:+33322489104">03 22 48 91 04</a>
+		</div>
+		<div class="footer-column">
+			<p class="footer-head">Mentions légales</p>
+			<a href="#">Politiques de confidentialités</a>
+			<a href="#">Sources</a>
+		</div>
 	</footer>
 </body>
-
 </html>

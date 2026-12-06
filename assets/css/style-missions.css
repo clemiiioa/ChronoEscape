@@ -1,87 +1,325 @@
-header {
-	position: sticky;
-	top: 0;
-	width: 100%;
-	z-index: 1001;
-	background-color: var(--bg-primary);
+:root {
+  --bg-main: #101018;
+  --bg-white: #ffffffcc;
+  --purple: #3b0e7e;
+  --black: #000000;
+
+  --fantastic: #b44fff;
+  --horror: #ff2538;
+  --adventure: #ffa000;
+
+  --font-title: "IM Fell Double Pica SC", serif;
+  --font-text: "Arimo", sans-serif;
 }
 
-#burger-menu {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	color: var(--text-primary);
-	padding: 5% 8%;
-	background-color: var(--bg-primary);
-	position: relative;
-	z-index: 1001;
-	border-bottom: 1px solid var(--border-default);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-header button {
-	background-color: transparent;
-	border: none;
-	width: 10%;
-	/* Permets d'avoir un curseur different en passant sur le bouton fonctionne que sur pc */
-	cursor: pointer;
+html {
+  scroll-behavior: smooth;
 }
 
-header button img {
-	display: block;
-	width: 100%;
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-text);
+  color: var(--bg-white);
+  font-size: 16px;
 }
 
-/* Navigation popup */
-
-.popupMenu {
-	position: fixed;
-	inset: 0;
-	width: 100%;
-	height: 100vh;
-	height: 100dvh;
-	background-color: #111113;
-	z-index: 1000;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	opacity: 0;
-	visibility: hidden;
-	transition: opacity 300ms ease-in-out;
+h1,
+h2 {
+  font-family: var(--font-title);
+  font-weight: normal;
+  text-transform: uppercase;
 }
 
-.popupMenu.open {
-	opacity: 1;
-	visibility: visible;
+/* bouton */
+.btn {
+  background-color: var(--purple);
+  color: var(--bg-white);
+  text-decoration: none;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 8px;
 }
 
-.popupMenu ul {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 1.5rem;
-	padding: 0;
-	margin: 0;
-	list-style: none;
+/* fonds flou communs */
+.banner-bg,
+.presentation-bg {
+  position: absolute;
+  inset: -15px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
 }
 
-.popupMenu li a {
-	font-size: 1.5em;
-	color: var(--text-primary);
-	text-decoration: none;
+/* partie banniere de fond */
+.banner {
+  position: relative;
+  height: 540px;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  overflow: hidden;
 }
 
-.popupMenu li a.active {
-	color: var(--brand-primary);
+.banner-bg {
+  background-image:
+    linear-gradient(to right, var(--black) 20%, transparent 100%),
+    url("../icons/bg-hero.png");
 }
 
-.contact {
-	display: flex;
-	justify-content: center;
-	gap: 40px;
-	margin-top: 10px;
+.banner-text {
+  position: relative;
+  z-index: 2;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
 }
 
-.contact img {
-	width: 24px;
-	height: 24px;
+.banner h1 {
+  font-size: 48px;
+}
+
+.banner p {
+  font-size: 18px;
+}
+
+/* partie des missions */
+.missions-box {
+  width: 80%;
+  margin: 0 auto;
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.missions-box h2 {
+  font-size: 36px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+}
+
+/* cartes */
+.card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--bg-white);
+}
+
+.big-card {
+  width: 48.5%;
+  aspect-ratio: 16 / 10;
+}
+
+.small-card {
+  width: 38%;
+  aspect-ratio: 16 / 10;
+}
+
+.card > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-filter {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 40%, var(--black) 100%);
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.category {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.fantastic {
+  color: var(--fantastic);
+}
+.horror {
+  color: var(--horror);
+}
+.adventure {
+  color: var(--adventure);
+}
+
+.card h3 {
+  font-size: 22px;
+}
+
+.card-meta {
+  font-size: 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.card-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.card-meta img,
+.stars img,
+footer img {
+  width: 24px;
+}
+
+.line {
+  height: 1px;
+  background-color: var(--bg-white);
+  margin-top: 40px;
+}
+
+/* partie de la presentation du site */
+.presentation {
+  position: relative;
+  height: 460px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.presentation-bg {
+  background-image: url("../icons/bg-about.jpg");
+  opacity: 0.4;
+}
+
+.presentation-text {
+  position: relative;
+  z-index: 2;
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.presentation h2 {
+  font-size: 38px;
+}
+
+.presentation p {
+  font-size: 18px;
+}
+
+/* responsive tablette */
+@media (max-width: 1024px) {
+  .banner {
+    height: 440px;
+    padding: 0 6%;
+  }
+
+  .banner-text {
+    width: 65%;
+  }
+
+  .banner h1 {
+    font-size: 40px;
+  }
+
+  .missions-box {
+    width: 90%;
+  }
+
+  .small-card {
+    width: 48.5%;
+  }
+
+  .presentation-text {
+    width: 75%;
+  }
+}
+
+/* responsive mobile */
+@media (max-width: 600px) {
+  .banner {
+    height: auto;
+    padding: 60px 6%;
+  }
+
+  .banner-text {
+    width: 100%;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .banner p {
+    font-size: 16px;
+  }
+
+  .missions-box {
+    width: 90%;
+    padding: 40px 0;
+    gap: 20px;
+  }
+
+  .missions-box h2 {
+    font-size: 28px;
+  }
+
+  .card-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .big-card,
+  .small-card {
+    width: 100%;
+  }
+
+  .card-meta img,
+  .stars img {
+    width: 18px;
+  }
+
+  .presentation {
+    height: auto;
+    padding: 60px 6%;
+  }
+
+  .presentation-text {
+    width: 100%;
+  }
+
+  .presentation h2 {
+    font-size: 28px;
+  }
+
+  .presentation p {
+    font-size: 16px;
+  }
 }
